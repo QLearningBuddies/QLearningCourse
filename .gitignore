@@ -9,3 +9,6 @@
 
 # Instructor-only quiz sources (plaintext answers) — never ship to students
 _authoring/
+
+# Python bytecode
+__pycache__/

@@ -55,11 +55,31 @@ Plus one shared folder:
 |------|----------|
 | `optional_badge_exams/` | Optional practice exams for the IBM badges, and their question banks. |
 
+## Running the Course
+
+**GitHub Codespaces (no local install).** On the repository page choose **Code → Codespaces →
+Create codespace**. The environment builds once (a few minutes), installs every library the
+course uses, and opens `Start_Here.ipynb`. If a notebook asks you to select a kernel,
+choose the Python environment at `/usr/local/bin/python`. GitHub's free tier includes a monthly allowance of Codespaces hours, so
+stop your codespace when you are done.
+
+**Your own machine.** Use Python 3.12, ideally in a virtual environment:
+
+```bash
+pip install -r requirements.txt
+jupyter lab
+```
+
+Either way, Module 1 walks you through creating your IBMid and saving your IBM Quantum API
+token. In a Codespace you can instead store the token as a Codespaces secret named
+`QISKIT_IBM_TOKEN`, which Qiskit picks up automatically.
+
 ## Prerequisites
 
 - Comfort with Python. You do not need prior quantum experience.
 - Linear algebra helps but is not assumed, Module 2 builds what the course needs.
-- An IBMid (free) and a working Qiskit install. Both are set up in Module 1.
+- An IBMid (free) and a working Qiskit install (pre-installed in Codespaces; see above). The
+  IBMid is set up in Module 1.
 
 ## Expected Effort
 

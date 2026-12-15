@@ -1,0 +1,33 @@
+{
+  "name": "Quantum Computing with Qiskit",
+  "build": {
+    "dockerfile": "Dockerfile",
+    "context": ".."
+  },
+  "features": {
+    "ghcr.io/devcontainers/features/python:1": {
+      "version": "none",
+      "installTools": false,
+      "installJupyterlab": true,
+      "configureJupyterlabAllowOrigin": "*"
+    }
+  },
+  "postCreateCommand": "git config --global pull.rebase false",
+  "forwardPorts": [8888],
+  "portsAttributes": {
+    "8888": { "label": "JupyterLab (optional)", "onAutoForward": "silent" }
+  },
+  "customizations": {
+    "codespaces": {
+      "openFiles": ["Start_Here.ipynb"]
+    },
+    "vscode": {
+      "extensions": ["ms-python.python", "ms-toolsai.jupyter"],
+      "settings": {
+        "python.defaultInterpreterPath": "/usr/local/bin/python",
+        "jupyter.kernels.excludePythonEnvironments": ["/usr/bin/python3", "/usr/bin/python"],
+        "files.exclude": { "**/.ipynb_checkpoints": true }
+      }
+    }
+  }
+}

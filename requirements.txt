@@ -1,0 +1,13 @@
+# Python packages for the Quantum Computing with Qiskit course.
+# Tested together on Python 3.12. Install with:  pip install -r requirements.txt
+qiskit[visualization]==2.6.3
+qiskit-ibm-runtime==0.52.1
+qiskit-aer==0.18.4
+numpy==2.5.5
+scipy==1.18.1
+matplotlib==3.11.2
+rustworkx==0.18.1
+pylatexenc==2.11
+ipywidgets==8.1.9
+ipykernel==7.4.0
+jupyterlab==4.7.0
