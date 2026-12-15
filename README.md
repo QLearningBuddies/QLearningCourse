@@ -23,16 +23,16 @@ rhythm, the setup you need before Module 1, and how work is submitted.
 
 ## IBM Badge Practice Exams
 
-Several modules line up with IBM Quantum Learning badges. [`badge_exams/`](badge_exams/README.md)
+Several modules line up with IBM Quantum Learning badges. [`optional_badge_exams/`](optional_badge_exams/README.md)
 holds an optional, ungraded practice exam for each one: same format as the weekly quizzes, but
 longer and pooled across every week the badge covers. The badge itself is earned on IBM's site.
 
 | Badge | Covered by |
 |-------|------------|
-| [Basics of Quantum Information](badge_exams/Basics_of_Quantum_Information_Practice_Exam.ipynb) | Weeks 2-4 |
-| [Fundamentals of Quantum Algorithms](badge_exams/Fundamentals_of_Quantum_Algorithms_Practice_Exam.ipynb) | Week 5 |
+| [Basics of Quantum Information](optional_badge_exams/Basics_of_Quantum_Information_Practice_Exam.ipynb) | Weeks 2-4 |
+| [Fundamentals of Quantum Algorithms](optional_badge_exams/Fundamentals_of_Quantum_Algorithms_Practice_Exam.ipynb) | Week 5 |
 | Foundations of Quantum Error Correction | Week 6 *(not released yet)* |
-| [Quantum Business Foundations](badge_exams/Quantum_Business_Foundations_Practice_Exam.ipynb) | Weeks 1, 5, 8 |
+| [Quantum Business Foundations](optional_badge_exams/Quantum_Business_Foundations_Practice_Exam.ipynb) | Weeks 1, 5, 8 |
 
 ## Repository Layout
 
@@ -53,7 +53,7 @@ Plus one shared folder:
 
 | Path | Contents |
 |------|----------|
-| `badge_exams/` | Optional practice exams for the IBM badges, and their question banks. |
+| `optional_badge_exams/` | Optional practice exams for the IBM badges, and their question banks. |
 
 ## Prerequisites
 
